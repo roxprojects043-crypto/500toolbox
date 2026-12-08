@@ -1,0 +1,44 @@
+{
+  "$schema": "https://static.modelcontextprotocol.io/schemas/2025-09-29/server.schema.json",
+  "name": "io.github.roxprojects043-crypto/500toolbox",
+  "title": "500Toolbox",
+  "description": "30 file, image and network tools: PDF conversion, background removal, DNS and SEO checks",
+  "version": "1.1.0",
+  "websiteUrl": "https://www.500toolbox.com/api/mcp",
+  "repository": {
+    "url": "https://github.com/roxprojects043-crypto/500toolbox",
+    "source": "github"
+  },
+  "remotes": [
+    {
+      "type": "streamable-http",
+      "url": "https://api.500toolbox.com/api/mcp",
+      "headers": [
+        {
+          "name": "x-api-key",
+          "description": "500Toolbox API key",
+          "isRequired": true,
+          "isSecret": true
+        }
+      ]
+    }
+  ],
+  "packages": [
+    {
+      "registryType": "npm",
+      "identifier": "@500toolbox/mcp",
+      "version": "1.2.0",
+      "transport": {
+        "type": "stdio"
+      },
+      "environmentVariables": [
+        {
+          "name": "TOOLBOX_API_KEY",
+          "description": "500Toolbox API key",
+          "isRequired": true,
+          "isSecret": true
+        }
+      ]
+    }
+  ]
+}
