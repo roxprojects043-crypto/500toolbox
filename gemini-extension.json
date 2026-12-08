@@ -1,0 +1,22 @@
+{
+  "name": "500toolbox",
+  "version": "1.2.0",
+  "description": "500Toolbox MCP Server: 30 tools for AI agents, SEO checks, web scraping, PDF and image utilities, converters and calculators. Free tier: 100 credits per month plus a 200-credit signup bonus.",
+  "mcpServers": {
+    "500toolbox": {
+      "command": "npx",
+      "args": ["-y", "@500toolbox/mcp@1.2.0"],
+      "env": {
+        "TOOLBOX_API_KEY": "${TOOLBOX_API_KEY}"
+      }
+    }
+  },
+  "settings": [
+    {
+      "name": "500Toolbox API Key",
+      "description": "Your free 500Toolbox API key. Get one at https://www.500toolbox.com/api/dashboard/keys",
+      "envVar": "TOOLBOX_API_KEY",
+      "sensitive": true
+    }
+  ]
+}
