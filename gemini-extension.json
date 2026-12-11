@@ -1,7 +1,7 @@
 {
   "name": "500toolbox",
   "version": "1.2.0",
-  "description": "500Toolbox MCP Server: 30 tools for AI agents, SEO checks, web scraping, PDF and image utilities, converters and calculators. Free tier: 100 credits per month plus a 200-credit signup bonus.",
+  "description": "500Toolbox MCP server with 30 tools for network checks, SEO checks, hashing, PDF tasks and image utilities. Free tier: 100 credits per month plus 200 welcome credits, then pay per successful call with no subscription.",
   "mcpServers": {
     "500toolbox": {
       "command": "npx",
